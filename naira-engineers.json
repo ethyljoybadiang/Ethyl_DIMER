@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "dimer-ai",
+  "private_key_id": "6a24482be380a24e715c3573417a0f294519acbc",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQC6z1wSwONCpl8e\nVOJB07YGpaMYcdRz6HE8DxOrvnfaLQZ5Urkj58iW7KYN6s3grXEKVsGeYAbjGkz0\n6GyAdcyTzBxSQ/KMEURppFBC7EikxynrW31myd4QzRi+8cqLMX+4qzy0YptGh1MG\nqHrXSfYsnsazsK976X7L1dGNkXCODqder8LRHr4O+Tho2kzsJNsmPjOko9/D4JSD\njak+YTT1qW/bpnpNoGXNAMDVRNdsHTnZvc2FAMs7ODaK3ygq3IkWMn15HaoneXqN\n0G06B51m6e5rtoyR9I3wvL+kyg4//+FR8iTYtSC5ii3zxvX8gAYq17ircmphn4Li\nRJhq3rUNAgMBAAECggEACVq+W9MMXkdJ/pEWFmFFXW5YbS4wCxDR8MW5gLFkO4jj\nKNqfWkCuTv5xL0O5hP1yamffQLDCz4b+4Qmtez5K3QDMz0LHR8PKlvarLTq7RYMS\noo49iJLlu5YlndQqRg+Xu3XZr5e7ekvm+K+hnRu/R8s4nIFlvDD8UDU4DdyBVB+q\nSPMeAN31PAyqvB2j+t8OkEI8uGbWq/Mn9vSD9ftVwN7yV7o5v7DEr/o3jLOd8LYW\nVX+RdbUBbL49TaIT1geZEIOMCCRbxl2rmZD4Sf7L4T6dv5drOgKmXCIjkXKfoqgB\ng/z6gUTyvkTH62BQ3OKO3Ja2Xd2Z3nnfEbAiQSw7CQKBgQDoley+o9iNLIg56IqW\nE1UwfERv4PY1+thIRqDWZDKdquNzk0e0bCPGumdLrGgi3rqLTzZ3e9RS+VHnEc6J\nbY7xSCXeHOazVjY/PS11BmnyLqg9lQwcP/lhgnBj+6+8LC3GFnfjKoGmuBFlDmRg\np1PJ76JcUTPk33dzi5d+trpn2QKBgQDNnbqdXVlfb0p+tBQv872D/J7KXVkPCRv2\nV+rIUk83+ITLONxnxY8UYFJQIc8Z+ZlIhUVTZq//wYariAM5iUwGhv7ew+oOOLlR\nVWO8jGGh7wcWpCShtEyfhx/H3oXT1wrI4HGULFehxcFlDdo6SF3FJFO6gEZ1vrXV\nm9BOPLHKVQKBgGyWGlqC2kZGxS7r/0/DpOEnEzh8edaHz1QnDU4qp2ru7pP17eMx\nHZ7ZRgKRcmjdPZBuogo0mNNILVHJAXkt2i+RtIQ3UAnoNRlfMYrSPMJhwBBINsg1\nofNBV8GGLuyWX6R8tuoq3S79/rkEeB6b4EWGCHI7QxQWtIkQYeE55Fs5AoGATRrY\n4CohWahiRyFAcLr2VohlA33956WC1t4hLP2wt0x6f7rS7BcpkHqOY35KK3NuB8Py\nO1RGq6Hm3mwiyXCzEb+N0/ujybF7zQQ4YnxCIHeCMPtcwUbbdPc287x+cvIxGSMR\ndH8sXX3LCBopu7FneIYm38k6ouzhQzkq5CvegAECgYASxCe0R+tc6SfPe+H1AC1r\n4LURhDCbpWwaQjxAxMlL5mLdMa8CpxUudo0rmKngVTODAuo4vPS8ApJzCVTHCsI1\nwfJBWNiZIEGuV7WI0WkkxwqUtseg5HRYk9aEmkDPl2o2lGECxwj9zSaSkZbO2Anr\nCEq0Qk/4qWWgxZ1vDm8O/A==\n-----END PRIVATE KEY-----\n",
+  "client_email": "naira-engineers@dimer-ai.iam.gserviceaccount.com",
+  "client_id": "115236272128690403258",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/naira-engineers%40dimer-ai.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
